@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MOBZYS | Movies, World News & Technology</title>
+
+  <meta name="description" content="Discover movies, world news, finance, technology and entertainment on Mobzys.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#080e1d">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+  <!-- TOP ANNOUNCEMENT -->
+  <div class="topbar">
+    <p>🌍 Worldwide access | Discover the world with MOBZYS</p>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <a href="index.html" class="logo">MOBZYS<span>.</span></a>
+
+    <nav class="navigation">
+      <a href="#home">Home</a>
+      <a href="#movies">Movies</a>
+      <a href="#news">World News</a>
+      <a href="#finance">Finance</a>
+      <a href="#technology">Technology</a>
+    </nav>
+
+    <button id="menuButton" aria-label="Open navigation">☰</button>
+
+  </header>
+
+  <!-- MAIN HERO -->
+  <main>
+
+    <section id="home" class="hero">
+
+      <div class="hero-content">
+
+        <span class="category">WELCOME TO MOBZYS</span>
+
+        <h1>Entertainment meets the world.</h1>
+
+        <p>
+          Discover movies, explore world news,
+          follow technology and understand finance.
+          Everything in one place.
+        </p>
+
+        <a href="#latest" class="primary-button">
+          Explore Now →
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories">
+
+      <a href="#movies" class="category-card">🎬 Movies & TV</a>
+
+      <a href="#news" class="category-card">🌍 World News</a>
+
+      <a href="#finance" class="category-card">💰 Finance</a>
+
+      <a href="#technology" class="category-card">💻 Technology</a>
+
+      <a href="#uganda" class="category-card">🇺🇬 Uganda</a>
+
+      <a href="#kenya" class="category-card">🇰🇪 Kenya</a>
+
+    </section>
+
+    <!-- SEARCH -->
+    <section class="search-section">
+
+      <h2>Discover something interesting</h2>
+
+      <input
+        type="search"
+        id="siteSearch"
+        placeholder="Search movies, news and articles..."
+      >
+
+    </section>
+
+    <!-- LATEST ARTICLES -->
+    <section id="latest" class="content-section">
+
+      <h2>Latest Stories</h2>
+
+      <div id="articleContainer" class="article-grid">
+
+        <!-- Articles will be loaded using JavaScript -->
+
+      </div>
+
+    </section>
+
+    <!-- MOVIES -->
+    <section id="movies" class="content-section">
+
+      <h2>🎬 Movies & Television</h2>
+
+      <p>Discover movies and television shows.</p>
+
+      <div id="movieContainer" class="movie-grid">
+
+        <!-- Movie discovery content loads here -->
+
+      </div>
+
+    </section>
+
+    <!-- WORLD NEWS -->
+    <section id="news" class="content-section">
+
+      <h2>🌍 World News</h2>
+
+      <div id="worldNews"></div>
+
+    </section>
+
+    <!-- FINANCE -->
+    <section id="finance" class="content-section">
+
+      <h2>💰 Finance & Business</h2>
+
+      <div id="financeNews"></div>
+
+    </section>
+
+    <!-- TECHNOLOGY -->
+    <section id="technology" class="content-section">
+
+      <h2>💻 Technology & Innovation</h2>
+
+      <div id="technologyNews"></div>
+
+    </section>
+
+    <!-- REGIONAL NEWS -->
+    <section id="uganda" class="content-section">
+
+      <h2>🇺🇬 Uganda News</h2>
+
+      <div id="ugandaNews"></div>
+
+    </section>
+
+    <section id="kenya" class="content-section">
+
+      <h2>🇰🇪 Kenya News</h2>
+
+      <div id="kenyaNews"></div>
+
+    </section>
+
+    <!-- ADVERTISEMENT SPACE -->
+    <section class="advertisement">
+
+      <p>Advertisement</p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+      <h2>MOBZYS.</h2>
+
+      <p>Movies, World News, Finance & Technology.</p>
+
+      <div class="footer-links">
+
+        <a href="about.html">About Us</a>
+
+        <a href="contact.html">Contact</a>
+
+        <a href="privacy.html">Privacy Policy</a>
+
+        <a href="terms.html">Terms</a>
+
+      </div>
+
+      <p>© <span id="currentYear"></span> MOBZYS. All rights reserved.</p>
+
+    </footer>
+
+  </main>
+
+  <script src="assets/js/app.js"></script>
+
+</body>
+</html>

@@ -3,204 +3,250 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>MOBZYS | Movies, World News & Technology</title>
-
-  <meta name="description" content="Discover movies, world news, finance, technology and entertainment on Mobzys.">
-
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#080e1d">
-
-  <link rel="manifest" href="manifest.json">
+  <meta name="description" content="MOBZYS brings entertainment, world news, technology and finance together in one destination.">
+  <meta name="theme-color" content="#090b12">
+  <title>MOBZYS — Entertainment Meets the World</title>
   <link rel="stylesheet" href="assets/css/style.css">
-
 </head>
 
 <body>
 
-  <!-- TOP ANNOUNCEMENT -->
-  <div class="topbar">
-    <p>🌍 Worldwide access | Discover the world with MOBZYS</p>
+  <div class="announcement">
+    <span class="live-dot"></span>
+    YOUR WORLD. YOUR STORIES. YOUR MOBZYS.
+    <span class="announcement-right">INFORMATION WITHOUT BORDERS</span>
   </div>
 
-  <!-- HEADER -->
-  <header class="header">
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="MOBZYS homepage">
+      MOBZYS<span>.</span>
+      <small>MEDIA NETWORK</small>
+    </a>
 
-    <a href="index.html" class="logo">MOBZYS<span>.</span></a>
+    <button id="menuButton" aria-expanded="false" aria-label="Open navigation">
+      ☰
+    </button>
 
     <nav class="navigation">
       <a href="#home">Home</a>
       <a href="#movies">Movies</a>
       <a href="#news">World News</a>
-      <a href="#finance">Finance</a>
       <a href="#technology">Technology</a>
+      <a href="#finance">Finance</a>
+      <a href="#uganda">Africa</a>
     </nav>
 
-    <button id="menuButton" aria-label="Open navigation">☰</button>
-
+    <a href="#latest" class="header-action">Explore Stories ↗</a>
   </header>
 
-  <!-- MAIN HERO -->
-  <main>
+  <main id="home">
 
-    <section id="home" class="hero">
+    <!-- HERO FEATURE -->
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">THE WORLD, CONNECTED</span>
 
-      <div class="hero-content">
-
-        <span class="category">WELCOME TO MOBZYS</span>
-
-        <h1>Entertainment meets the world.</h1>
+        <h1>
+          Entertainment<br>
+          meets <span>the world.</span>
+        </h1>
 
         <p>
-          Discover movies, explore world news,
-          follow technology and understand finance.
-          Everything in one place.
+          Discover movies, explore technology, follow world events
+          and understand the stories shaping tomorrow.
         </p>
 
-        <a href="#latest" class="primary-button">
-          Explore Now →
-        </a>
+        <div class="hero-actions">
+          <a class="primary-button" href="#latest">Explore MOBZYS ↗</a>
+          <a class="text-button" href="#movies">Discover entertainment →</a>
+        </div>
 
+        <div class="hero-note">
+          <span class="live-dot"></span>
+          ONE DESTINATION. MANY PERSPECTIVES.
+        </div>
       </div>
 
+      <div class="hero-art" aria-label="MOBZYS editorial artwork">
+        <div class="art-circle"></div>
+        <div class="art-label">MOBZYS<br>MEDIA<br>NETWORK</div>
+        <div class="art-bottom">DISCOVER WHAT MATTERS.</div>
+      </div>
     </section>
 
-    <!-- CATEGORIES -->
-    <section class="categories">
+    <!-- CATEGORY STRIP -->
+    <section class="category-strip" aria-label="Explore categories">
+      <a class="category-card" href="#movies" data-target="#movies">
+        <span>01 / ENTERTAINMENT</span>
+        <strong>Movies & TV</strong>
+        <b>↗</b>
+      </a>
 
-      <a href="#movies" class="category-card">🎬 Movies & TV</a>
+      <a class="category-card" href="#news" data-target="#news">
+        <span>02 / GLOBAL</span>
+        <strong>World News</strong>
+        <b>↗</b>
+      </a>
 
-      <a href="#news" class="category-card">🌍 World News</a>
+      <a class="category-card" href="#technology" data-target="#technology">
+        <span>03 / INNOVATION</span>
+        <strong>Technology</strong>
+        <b>↗</b>
+      </a>
 
-      <a href="#finance" class="category-card">💰 Finance</a>
-
-      <a href="#technology" class="category-card">💻 Technology</a>
-
-      <a href="#uganda" class="category-card">🇺🇬 Uganda</a>
-
-      <a href="#kenya" class="category-card">🇰🇪 Kenya</a>
-
+      <a class="category-card" href="#finance" data-target="#finance">
+        <span>04 / BUSINESS</span>
+        <strong>Finance</strong>
+        <b>↗</b>
+      </a>
     </section>
 
     <!-- SEARCH -->
     <section class="search-section">
-
-      <h2>Discover something interesting</h2>
-
-      <input
-        type="search"
-        id="siteSearch"
-        placeholder="Search movies, news and articles..."
-      >
-
-    </section>
-
-    <!-- LATEST ARTICLES -->
-    <section id="latest" class="content-section">
-
-      <h2>Latest Stories</h2>
-
-      <div id="articleContainer" class="article-grid">
-
-        <!-- Articles will be loaded using JavaScript -->
-
+      <div>
+        <span class="eyebrow">FIND YOUR INTEREST</span>
+        <h2>What are you looking for?</h2>
       </div>
 
+      <input
+        id="searchInput"
+        type="search"
+        placeholder="Search movies, stories, technology..."
+        aria-label="Search MOBZYS content"
+      >
+    </section>
+
+    <!-- LATEST STORIES -->
+    <section class="content-section" id="latest">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">STAY INFORMED</span>
+          <h2>Latest stories<span>.</span></h2>
+          <p>Stories and developments from around the world.</p>
+        </div>
+        <span class="section-number">01 — STORIES</span>
+      </div>
+
+      <div class="article-grid"></div>
     </section>
 
     <!-- MOVIES -->
-    <section id="movies" class="content-section">
-
-      <h2>🎬 Movies & Television</h2>
-
-      <p>Discover movies and television shows.</p>
-
-      <div id="movieContainer" class="movie-grid">
-
-        <!-- Movie discovery content loads here -->
-
+    <section class="content-section alternate-section" id="movies">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">WATCH. DISCOVER. EXPLORE.</span>
+          <h2>Movies & television<span>.</span></h2>
+          <p>Discover shows, entertainment and television information.</p>
+        </div>
+        <span class="section-number">02 — ENTERTAINMENT</span>
       </div>
 
+      <div class="movie-grid"></div>
     </section>
 
     <!-- WORLD NEWS -->
-    <section id="news" class="content-section">
+    <section class="content-section" id="news">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">BEYOND BORDERS</span>
+          <h2>World news<span>.</span></h2>
+          <p>Understand the events shaping our world.</p>
+        </div>
+        <span class="section-number">03 — GLOBAL</span>
+      </div>
 
-      <h2>🌍 World News</h2>
-
-      <div id="worldNews"></div>
-
+      <div class="article-grid"></div>
     </section>
 
     <!-- FINANCE -->
-    <section id="finance" class="content-section">
+    <section class="content-section alternate-section" id="finance">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">MONEY & MARKETS</span>
+          <h2>Finance<span>.</span></h2>
+          <p>Business, markets, economic developments and financial education.</p>
+        </div>
+        <span class="section-number">04 — FINANCE</span>
+      </div>
 
-      <h2>💰 Finance & Business</h2>
-
-      <div id="financeNews"></div>
-
+      <div class="article-grid"></div>
     </section>
 
     <!-- TECHNOLOGY -->
-    <section id="technology" class="content-section">
+    <section class="content-section" id="technology">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">THE FUTURE IS NOW</span>
+          <h2>Technology<span>.</span></h2>
+          <p>Discover innovation, digital tools, science and AI.</p>
+        </div>
+        <span class="section-number">05 — TECHNOLOGY</span>
+      </div>
 
-      <h2>💻 Technology & Innovation</h2>
-
-      <div id="technologyNews"></div>
-
+      <div class="article-grid"></div>
     </section>
 
-    <!-- REGIONAL NEWS -->
-    <section id="uganda" class="content-section">
+    <!-- UGANDA -->
+    <section class="content-section alternate-section" id="uganda">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">EAST AFRICA</span>
+          <h2>Uganda & Africa<span>.</span></h2>
+          <p>Regional developments, people, business and culture.</p>
+        </div>
+        <span class="section-number">06 — AFRICA</span>
+      </div>
 
-      <h2>🇺🇬 Uganda News</h2>
-
-      <div id="ugandaNews"></div>
-
+      <div class="article-grid"></div>
     </section>
 
-    <section id="kenya" class="content-section">
+    <!-- KENYA -->
+    <section class="content-section" id="kenya">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">REGIONAL PERSPECTIVES</span>
+          <h2>Kenya & beyond<span>.</span></h2>
+          <p>Explore stories and developments across the region.</p>
+        </div>
+        <span class="section-number">07 — REGION</span>
+      </div>
 
-      <h2>🇰🇪 Kenya News</h2>
-
-      <div id="kenyaNews"></div>
-
+      <div class="article-grid"></div>
     </section>
 
     <!-- ADVERTISEMENT SPACE -->
     <section class="advertisement">
-
-      <p>Advertisement</p>
-
+      <span>ADVERTISEMENT</span>
+      <p>Advertising space reserved for approved advertising placements.</p>
     </section>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-
-      <h2>MOBZYS.</h2>
-
-      <p>Movies, World News, Finance & Technology.</p>
-
-      <div class="footer-links">
-
-        <a href="about.html">About Us</a>
-
-        <a href="contact.html">Contact</a>
-
-        <a href="privacy.html">Privacy Policy</a>
-
-        <a href="terms.html">Terms</a>
-
-      </div>
-
-      <p>© <span id="currentYear"></span> MOBZYS. All rights reserved.</p>
-
-    </footer>
 
   </main>
 
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home">
+      MOBZYS<span>.</span>
+      <small>MEDIA NETWORK</small>
+    </a>
+
+    <p>Entertainment meets the world.</p>
+
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#movies">Entertainment</a>
+      <a href="#news">News</a>
+      <a href="#technology">Technology</a>
+      <a href="#finance">Finance</a>
+      <a href="mailto:mobzysupport@gmail.com">Contact</a>
+    </div>
+
+    <p class="copyright">
+      © <span id="currentYear">2026</span> MOBZYS. All rights reserved.
+    </p>
+  </footer>
+
   <script src="assets/js/content.js"></script>
-<script src="assets/js/app.js"></script>
+  <script src="assets/js/app.js"></script>
 
 </body>
 </html>
